@@ -1,0 +1,1 @@
+Our main communication tool is [Slack][slack.com]. You should have received an invite to the Naecker Lab team when you were hired to join the lab.  
