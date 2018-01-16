@@ -1,6 +1,8 @@
+[[Home]]
+
 Software
 
-- [Git](https://github.com/naecker-lab/lab-manual/wiki/Git)
+- [[Git]]
 - [LaTeX](https://github.com/naecker-lab/lab-manual/wiki/LaTeX)
 - [oTree](https://github.com/naecker-lab/lab-manual/wiki/oTree)
 - [R](https://github.com/naecker-lab/lab-manual/wiki/R)
