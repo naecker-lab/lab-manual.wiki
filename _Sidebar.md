@@ -1,12 +1,14 @@
 [[Home]]
 
 Software
+
 - [[Unix]]
 - [[Git]]
 - [[oTree]]
 - [[R]]
-- [[LaTeX]
+- [[LaTeX]]
 
 Project Management
+
 - [[Slack]]
 - [[Trello]]
