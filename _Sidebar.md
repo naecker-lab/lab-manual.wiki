@@ -1,7 +1,6 @@
 [[Home]]
 
 Software
-
 - [[Unix]]
 - [[Git]]
 - [[oTree]]
@@ -9,6 +8,5 @@ Software
 - [[LaTeX]
 
 Project Management
-
 - [[Slack]]
 - [[Trello]]
