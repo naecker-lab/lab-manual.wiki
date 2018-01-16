@@ -2,13 +2,13 @@
 
 Software
 
+- [[Unix]]
 - [[Git]]
-- [LaTeX](https://github.com/naecker-lab/lab-manual/wiki/LaTeX)
-- [oTree](https://github.com/naecker-lab/lab-manual/wiki/oTree)
-- [R](https://github.com/naecker-lab/lab-manual/wiki/R)
-- [Unix](https://github.com/naecker-lab/lab-manual/wiki/Unix)
+- [[oTree]]
+- [[R]]
+- [[LaTeX]
 
 Project Management
 
-- [Slack](https://github.com/naecker-lab/lab-manual/wiki/Slack)
-- [Trello](https://github.com/naecker-lab/lab-manual/wiki/Trello)
+- [[Slack]]
+- [[Trello]]
