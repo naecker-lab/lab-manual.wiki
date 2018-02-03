@@ -1,4 +1,4 @@
-Welcome to the lab manual for the Naecker Lab! All research assistants are expected to familiarize themselves with the content of this wiki.
+Welcome to the lab manual for the Naecker Lab! All research assistants are expected to familiarize themselves with the content of this wiki.  This will introduce you to all of the software and best practices we use in the lab.
 
 To get started, work though the pages to the right. Message Professor Naecker or a head RA if you have any difficulty with any of the steps.
 
