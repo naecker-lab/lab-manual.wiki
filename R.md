@@ -8,3 +8,5 @@
 * dplyr
 * stringr
 * texreg
+
+# Helpful links for using Shiny
