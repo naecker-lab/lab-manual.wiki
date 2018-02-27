@@ -10,4 +10,7 @@
 * texreg
 
 # Helpful links for using Shiny
--
+- [Shiny Cheat Sheet] (http://shiny.rstudio.com/images/shiny-cheatsheet.pdf)
+- [Shiny Tutorial] (https://shiny.rstudio.com/tutorial/)
+- Some cool examples of Shiny apps
+-- [Soccer Analytics Dashboard] (https://gallery.shinyapps.io/premierLeague/)
