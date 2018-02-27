@@ -10,6 +10,6 @@
 * texreg
 
 # Helpful links for using Shiny
-- [Shiny Cheat Sheet] (http://shiny.rstudio.com/images/shiny-cheatsheet.pdf)
-- [Shiny Tutorial] (https://shiny.rstudio.com/tutorial/)
-- [Example of Reactivity] (https://github.com/rstudio/shiny-examples/blob/master/003-reactivity/app.R)
+- Shiny Cheat Sheet: (http://shiny.rstudio.com/images/shiny-cheatsheet.pdf)
+- Shiny Tutorial: (https://shiny.rstudio.com/tutorial/)
+- Example of Reactivity: (https://github.com/rstudio/shiny-examples/blob/master/003-reactivity/app.R)
