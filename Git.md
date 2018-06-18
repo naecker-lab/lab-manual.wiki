@@ -12,7 +12,7 @@ Git is a distributed version control system (VCS). It is used primarily for trac
 - A very nice one-page [cheat sheet](https://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf).
 - [Tutorials](https://www.atlassian.com/git) from Atlassian.
 - Try [Git walkthrough](https://try.github.io/levels/1/challenges/1) from Github.
-- [Happy Git and GitHub for the useR](Happy Git and GitHub for the useR)
+- [Happy Git and GitHub for the useR](http://happygitwithr.com/)
 4. If you would like a third-party program to help visualize what is going on with Git, try [SourceTree](https://www.atlassian.com/software/sourcetree).
 
 # Basic Git Workflow
