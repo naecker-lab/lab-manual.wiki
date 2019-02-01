@@ -23,4 +23,5 @@
 - [Saurav Kaushik: How I created a package in R & published it on CRAN / GitHub (and you can too)](https://www.analyticsvidhya.com/blog/2017/03/create-packages-r-cran-github)
 - [Jeff Leek: Developing R Packages](https://github.com/jtleek/rpackages)
 - [Hadley Wickham: R Packages (book)](http://r-pkgs.had.co.nz/)
+- [RStudio Package Cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/03/devtools-cheatsheet.pdf)
 
