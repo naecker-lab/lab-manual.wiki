@@ -10,6 +10,17 @@
 * texreg
 
 # Helpful links for using Shiny
+
 - Shiny Cheat Sheet: http://shiny.rstudio.com/images/shiny-cheatsheet.pdf
 - Shiny Tutorial: https://shiny.rstudio.com/tutorial/
 - Example of Reactivity: https://github.com/rstudio/shiny-examples/blob/master/003-reactivity/app.R
+
+# Package Development
+
+- [RStudio Conference 2018 talks](https://www.rstudio.com/resources/videos/rstudioconf-2018-talks/#packages)
+- [James Curley: R Package Tutorial](https://github.com/jalapic/RPackage)
+- [Hillary Parker: Writing an R package from scratch](https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
+- [Saurav Kaushik: How I created a package in R & published it on CRAN / GitHub (and you can too)](https://www.analyticsvidhya.com/blog/2017/03/create-packages-r-cran-github)
+- [Jeff Leek: Developing R Packages](https://github.com/jtleek/rpackages)
+- [Hadley Wickham: R Packages (book)](http://r-pkgs.had.co.nz/)
+
