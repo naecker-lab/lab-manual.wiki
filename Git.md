@@ -36,3 +36,7 @@ Git is a distributed version control system (VCS). It is used primarily for trac
 - Run git "commit -m "Useful reminder here about what I just did to commit your changes"". This only updates the local repository, though.
 - It is fine to cycle through many add/commits, one for each major change you make to the code.
 - At the end of the day/work session, run "git push origin master" to update the web repository with your new commit(s).
+
+# Advanced Workflow: Branches and Pull Requests
+
+- [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
