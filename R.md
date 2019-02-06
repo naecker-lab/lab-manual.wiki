@@ -8,6 +8,10 @@
 - The RStudio folks have put together [a nice getting started page](https://support.rstudio.com/hc/en-us/articles/201141096-Getting-Started-with-R).
 - Data carpentry [R for Social Scientists course](https://datacarpentry.org/r-socialsci/)
 
+# Coding Style
+
+We'll generally follow the [Tidyverse style guide](https://style.tidyverse.org/) when writing R code.
+
 # Packages
 
 In addition to base R, you can add what are called packages to your code to get access to useful functions or data that other people have written. The following packages are very useful:
