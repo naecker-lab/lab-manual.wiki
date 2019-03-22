@@ -18,4 +18,4 @@ data/
 ├── slides/            <- Rmd and/or LaTeX files for generating presentation slides.
 ```
 
-Adapted from [here](https://drivendata.github.io/cookiecutter-data-science/)
+Adapted from [here](https://drivendata.github.io/cookiecutter-data-science/).
