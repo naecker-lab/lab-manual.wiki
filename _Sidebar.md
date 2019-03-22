@@ -8,12 +8,18 @@ Software
 - [[R]]
 - [[LaTeX]]
 
+
+Checklists and Style
+
+- [[Paper Checklist]]
+- [[Visualizations]]
+
 Project Management
 
 - [[Slack]]
 - [[Trello]]
 - [[Repository Structure]]
-- [[Paper Checklist]]
+
 
 Other
 
