@@ -8,3 +8,10 @@ Before a new draft of a manuscript is circulated or submitted, the following tas
 - Make sure all factual claims in text match tables/figures or are otherwise supported.
 - Make sure all figures print clearly in black-and-white.
 - Check any mathematical/logical claims made in the paper are correct and documented.
+
+Paper style guidelines:
+
+- References to tables and figures should be capitalized. (Eg, "See Table 2" instead of "See table 2".) References to equations are *not* capitalized.
+- Use the Oxford comma.
+- Citations should be of the form Smith and Jones (2010), unless inside a parenthetical (Smith and Jones, 2010). Using the `natbib` LaTeX package, these can be accomplished with `\citet` and `\citep`, respectively.
+- The paper title, sections, and subsections should have every world capitalized. Labels on graphs and tables, as well as the axes and headers, should have only the first word capitalized.
