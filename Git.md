@@ -7,12 +7,17 @@ Git is a distributed version control system (VCS). It is used primarily for trac
 1. Install Git. If you have a Mac, this is done already. Just type "git version" in your Terminal program to confirm. If you have a Windows machine, download it [here](https://git-scm.com/download/win).
 2. Make an account on [GitHub](https://github.com/). This is one of many places that you can use to sync your local git repository with one in the cloud so that your collaborators can easily see what you've done.
 3. Use one or more of the following tutorials to learn the basic of Git and GitHub:
+
 - [ProGit](https://git-scm.com/book/en/v2) online book, chapter 1-3 and 5-7
 - This [git branching game](http://learngitbranching.js.org/) was very useful.
 - A very nice one-page [cheat sheet](https://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf).
 - [Tutorials](https://www.atlassian.com/git) from Atlassian.
 - Try [Git walkthrough](https://try.github.io/levels/1/challenges/1) from Github.
 - [Happy Git and GitHub for the useR](http://happygitwithr.com/)
+- [StackOverflow guide to Git for beginners](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
+- [Version Control with Git](http://swcarpentry.github.io/git-novice/) from Software Carpentry
+
+
 4. If you would like a third-party program to help visualize what is going on with Git, try [SourceTree](https://www.atlassian.com/software/sourcetree).
 
 # Basic Git Workflow
