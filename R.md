@@ -6,7 +6,10 @@
 # Guides
 
 - The RStudio folks have put together [a nice getting started page](https://support.rstudio.com/hc/en-us/articles/201141096-Getting-Started-with-R).
-- Data carpentry [R for Social Scientists course](https://datacarpentry.org/r-socialsci/)
+- Data Carpentry has put together a number of R courses:
+   + [R for Social Scientists course](https://datacarpentry.org/r-socialsci/)
+   + [R for Reproducible Scientific Analysis](http://swcarpentry.github.io/r-novice-gapminder/)
+   + [Programming with R](http://swcarpentry.github.io/r-novice-inflammation/)
 
 # Coding Style
 
