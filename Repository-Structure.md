@@ -1,12 +1,7 @@
 Repositories for research projects should have the following structure:
 
-README.md
-
-Makefile
-data/
-
 ```
-├── Makefile           <- Makefile with commands like `make data` or `make train`
+├── Makefile           <- Makefile with commands like `make data` or `make paper`
 ├── README.md          <- Contains any info a new person would need to replicate paper/slides output.
 ├── .gitignore         <- Files for git to ignore, including .Rhistory, .DS_Store, and LaTex aux files.
 ├── data/
