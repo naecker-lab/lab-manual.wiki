@@ -13,7 +13,17 @@
 
 # Coding Style
 
-We'll generally follow the [Tidyverse style guide](https://style.tidyverse.org/) when writing R code.
+We'll generally follow the [Tidyverse style guide](https://style.tidyverse.org/) when writing R code.  Some key suggestions:
+
+*Comment code liberally*. Each script should have a description of what the script is supposed to accomplish at the top. Functions should have a description of their inputs and desired outputs. 
+
+*Use whitespace to make code more human-readable.* Mathematical operators should have padding on either side (ie `x < 1` instead of `x<1`).  Commas separating arguments to functions should have trailing spaces (ie `func(x, y)` instead of `func(x,y)`.  Lists should use extra padding so that they are visually aligned, eg:
+
+```
+short_thing                 = 1
+longer_thing_here           = 2
+super_long_thing_right_here = 3
+```
 
 # Packages
 
