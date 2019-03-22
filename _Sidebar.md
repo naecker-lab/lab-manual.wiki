@@ -14,3 +14,7 @@ Project Management
 - [[Trello]]
 - [[Repository Structure]]
 - [[Paper Checklist]]
+
+Other
+
+- [[Recommendation Letters]]
