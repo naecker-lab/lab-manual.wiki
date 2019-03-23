@@ -33,3 +33,7 @@ The analysis should be performed entirely by version-controlled scripts that go 
 - There should then be one or more [R Markdown](https://rmarkdown.rstudio.com/) scripts that contain the text of the paper slides, as well as the code to produce the final graphics and tables. 
 
 - Bibliography management should be done with [Bibtex](http://www.bibtex.org/).
+
+### References
+
+- [LangCog Lab Onboarding Guide](http://babieslearninglanguage.blogspot.com/2017/01/onboarding.html)
