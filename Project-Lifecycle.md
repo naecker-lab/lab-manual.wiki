@@ -16,7 +16,7 @@ All projects should be preregistered before data collection. This can be done wi
 
 Data collection may be done in a physical lab space, or on [Amazon Mechanical Turk](https://www.mturk.com/).  To publish experiments to mTurk, you can use the [mTurkR package](https://cran.r-project.org/web/packages/MTurkR/MTurkR.pdf).
 
-## 4. Analysis and Writing
+## 5. Analysis and Writing
 
 Before beginning the analysis process, make sure the project directory is properly version controlled and [organized](https://github.com/naecker-lab/lab-manual/wiki/Repository-Structure).  
 
