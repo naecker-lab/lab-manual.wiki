@@ -1,0 +1,1 @@
+- The [Essential skills for reproducible research computing](https://barbagroup.github.io/essential_skills_RRC/) workshop has hands-on exercises for a number of the tools we use, including R, Unix, git, and GitHub.
