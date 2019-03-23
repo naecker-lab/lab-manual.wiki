@@ -15,3 +15,7 @@ Paper style guidelines:
 - Use the Oxford comma.
 - Citations should be of the form Smith and Jones (2010), unless inside a parenthetical (Smith and Jones, 2010). Using the `natbib` LaTeX package, these can be accomplished with `\citet` and `\citep`, respectively.
 - The paper title, sections, and subsections should have every world capitalized. Labels on graphs and tables, as well as the axes and headers, should have only the first word capitalized.
+
+## References
+
+- [LangCog Lab Paper Submission Checklist](http://babieslearninglanguage.blogspot.com/2017/01/paper-submission-checklist.html)
