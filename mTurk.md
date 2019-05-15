@@ -30,6 +30,8 @@ You can also add other requirements (eg income or education levels), though this
 
 Another [common method](https://blog.mturk.com/tutorial-best-practices-for-managing-workers-in-follow-up-surveys-or-longitudinal-studies-4d0732a7319b) is to run a short, broad survey to collect basic demographics and preferences, and then invite only a subset of the Turkers who fill out that survey to come back for more detailed experiments.
 
+See also this [guide for academic researchers](http://wiki.wearedynamo.org/index.php/Guidelines_for_Academic_Requesters) written by Turkers.
+
 ## Data Analysis
 
 Finally, what can you do once the data has already been collected? Obviously you want to discard responses that didn't get a sufficient number of the attention check questions right, or had to submit those questions multiple times.
