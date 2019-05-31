@@ -49,6 +49,21 @@ Git is a distributed version control system (VCS). It is used primarily for trac
 - Commits should generally focus on one logical purpose/goal.  If you make several conceptual changes to the code, this should ideally be multiple commits.
 - If there are changes that have been pushed since you last pulled the repo, git will attempt to merge the changes.  This can be done automatically if the changes are to different files or parts of a file.  If not, git will show you the conflicting lines, and you will have to select the preferred version.  More details [here](https://help.github.com/en/articles/resolving-a-merge-conflict-using-the-command-line).
 
+## Aliases
+
+I recommend using git aliases for increase productivity. For example, instead of typing `git commit -m "Message"`, on my machines I can type `git cm "Message"`. How did I set this up?  There are two ways:
+
+1. Edit the file `~/.gitconfig` on your machine in the following way:
+
+```
+[alias]
+	cm = commit -m
+```
+
+2. Or you can do it via the command line with `git config --global alias.cm 'commit -m'`.
+
+More details [here](https://git.wiki.kernel.org/index.php/Aliases) as well as many examples.  Most of these are fairly niche or advanced.  However, I do like the one for [printing pretty logs](https://git.wiki.kernel.org/index.php/Aliases#Getting_pretty_logs).
+
 # Advanced Workflow: Branches and Pull Requests
 
 - [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
