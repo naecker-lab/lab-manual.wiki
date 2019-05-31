@@ -2,6 +2,7 @@
 
 - Install R: <https://www.r-project.org/>. This will install the R language itself as well as a program for writing and running R code. (This is called an IDE for Integrated Development Environment.) The standard IDE that gets installed is also called R, confusingly.
 - Instead of using the default IDE, I recommend [installing RStudio](https://www.rstudio.com/products/RStudio/) and writing/running all your code from there.
+- Here is a [nice video introducing R](https://www.youtube.com/watch?v=6S9r_YbqHy8) for programmers coming from other languages.
 
 # Guides
 
