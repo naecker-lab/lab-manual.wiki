@@ -1,1 +1,3 @@
 - The [Essential skills for reproducible research computing](https://barbagroup.github.io/essential_skills_RRC/) workshop has hands-on exercises for a number of the tools we use, including R, Unix, git, and GitHub.
+- Check out the [Data Carpentry Social Science Curriculum](https://datacarpentry.org/lessons/#social-science-curriculum), which has courses on R and Python.
+- The [Coursera Data Science Specialization](https://www.coursera.org/specializations/jhu-data-science) track seems very useful.
