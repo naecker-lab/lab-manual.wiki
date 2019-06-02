@@ -8,7 +8,7 @@ Tools
 - [[R]]
 - [[LaTeX]]
 - [[mTurk]]
-
+- [[Miscellaneous Software Resources]]
 
 Checklists and Style
 
